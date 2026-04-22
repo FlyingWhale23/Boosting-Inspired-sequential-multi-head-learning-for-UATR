@@ -1,0 +1,68 @@
+version: SMHL-SE
+description: SMHL-SE
+time_version: False # if set ture, add time information in version
+save_version_files: False # if set true, save each version files in runs
+save_version_file_patterns:
+  - "*.py"
+  - "*.yaml"
+pass_dirs:
+  - '.'
+  - '_'
+  - 'runs'
+  - 'results'
+
+# filepath
+train_dirs:
+  - ../shipsear/A/A_train_16k
+  - ../shipsear/B/B_train_16k
+  - ../shipsear/C/C_train_16k
+  - ../shipsear/D/D_train_16k
+  - ../shipsear/E/E_train_16k
+
+valid_dirs:
+  - ../shipsear/A/A_val_16k
+  - ../shipsear/B/B_val_16k
+  - ../shipsear/C/C_val_16k
+  - ../shipsear/D/D_val_16k
+  - ../shipsear/E/E_val_16k
+
+test_dirs:
+  - ../shipsear/A/A_test_16k
+  - ../shipsear/B/B_test_16k
+  - ../shipsear/C/C_test_16k
+  - ../shipsear/D/D_test_16k
+  - ../shipsear/E/E_test_16k
+
+result_dir: ./results
+# audio preprocess
+sr: 16000
+n_fft: 4096
+n_mels: 128
+win_length: 4096
+hop_length: 1024
+power: 2.0
+secs: 3
+
+cuda: True
+# train
+random_seed: 48
+epochs: 100
+batch_size: 256
+
+num_workers: 0
+lr: 1e-4
+device_ids:
+  - 0
+#  - 7
+valid_every_epochs: 1
+early_stop_epochs: 5
+start_save_model_epochs: 100
+save_model_interval_epochs: 1
+start_scheduler_epoch: 20
+start_valid_epoch: 0
+
+
+
+# test
+load_epoch: False # it will test your model if set a value, e.g. best, 10, 100
+gmm_n: False

@@ -1,0 +1,105 @@
+INFO:utils:Version: baseline(resnet18)-seed_48, Seed: 48
+INFO:utils:Num classes: 5
+INFO:utils:Epoch-0	loss:0.99812
+INFO:utils:A		loss: 1.512	acc: 0.000
+INFO:utils:B		loss: 1.280	acc: 1.000
+INFO:utils:C		loss: 1.532	acc: 0.006
+INFO:utils:D		loss: 1.617	acc: 0.000
+INFO:utils:E		loss: 2.001	acc: 0.000
+INFO:utils:Total average:		loss: 1.589	acc: 0.201
+INFO:utils:Best epoch now is:    0
+INFO:utils:Epoch-1	loss:0.28125
+INFO:utils:A		loss: 1.284	acc: 0.083
+INFO:utils:B		loss: 0.422	acc: 1.000
+INFO:utils:C		loss: 2.090	acc: 0.000
+INFO:utils:D		loss: 1.542	acc: 0.094
+INFO:utils:E		loss: 2.779	acc: 0.068
+INFO:utils:Total average:		loss: 1.623	acc: 0.249
+INFO:utils:Epoch-2	loss:0.06157
+INFO:utils:A		loss: 0.953	acc: 0.528
+INFO:utils:B		loss: 0.041	acc: 1.000
+INFO:utils:C		loss: 1.726	acc: 0.409
+INFO:utils:D		loss: 0.364	acc: 0.927
+INFO:utils:E		loss: 1.772	acc: 0.318
+INFO:utils:Total average:		loss: 0.971	acc: 0.636
+INFO:utils:Best epoch now is:    2
+INFO:utils:Epoch-3	loss:0.01946
+INFO:utils:A		loss: 0.231	acc: 0.903
+INFO:utils:B		loss: 0.081	acc: 0.967
+INFO:utils:C		loss: 0.523	acc: 0.825
+INFO:utils:D		loss: 0.100	acc: 0.979
+INFO:utils:E		loss: 0.137	acc: 0.955
+INFO:utils:Total average:		loss: 0.214	acc: 0.926
+INFO:utils:Best epoch now is:    3
+INFO:utils:Epoch-4	loss:0.00793
+INFO:utils:A		loss: 0.178	acc: 0.931
+INFO:utils:B		loss: 0.127	acc: 0.933
+INFO:utils:C		loss: 0.311	acc: 0.889
+INFO:utils:D		loss: 0.105	acc: 0.969
+INFO:utils:E		loss: 0.015	acc: 1.000
+INFO:utils:Total average:		loss: 0.147	acc: 0.944
+INFO:utils:Best epoch now is:    4
+INFO:utils:Epoch-5	loss:0.00414
+INFO:utils:A		loss: 0.167	acc: 0.917
+INFO:utils:B		loss: 0.097	acc: 0.950
+INFO:utils:C		loss: 0.156	acc: 0.953
+INFO:utils:D		loss: 0.069	acc: 0.958
+INFO:utils:E		loss: 0.008	acc: 1.000
+INFO:utils:Total average:		loss: 0.099	acc: 0.956
+INFO:utils:Best epoch now is:    5
+INFO:utils:Epoch-6	loss:0.00175
+INFO:utils:A		loss: 0.205	acc: 0.903
+INFO:utils:B		loss: 0.216	acc: 0.917
+INFO:utils:C		loss: 0.082	acc: 0.982
+INFO:utils:D		loss: 0.119	acc: 0.958
+INFO:utils:E		loss: 0.005	acc: 1.000
+INFO:utils:Total average:		loss: 0.125	acc: 0.952
+INFO:utils:Epoch-7	loss:0.00135
+INFO:utils:A		loss: 0.205	acc: 0.917
+INFO:utils:B		loss: 0.263	acc: 0.917
+INFO:utils:C		loss: 0.077	acc: 0.977
+INFO:utils:D		loss: 0.099	acc: 0.958
+INFO:utils:E		loss: 0.005	acc: 1.000
+INFO:utils:Total average:		loss: 0.130	acc: 0.954
+INFO:utils:Epoch-8	loss:0.00098
+INFO:utils:A		loss: 0.187	acc: 0.917
+INFO:utils:B		loss: 0.217	acc: 0.933
+INFO:utils:C		loss: 0.079	acc: 0.977
+INFO:utils:D		loss: 0.087	acc: 0.958
+INFO:utils:E		loss: 0.006	acc: 1.000
+INFO:utils:Total average:		loss: 0.115	acc: 0.957
+INFO:utils:Epoch-9	loss:0.00072
+INFO:utils:A		loss: 0.168	acc: 0.931
+INFO:utils:B		loss: 0.178	acc: 0.933
+INFO:utils:C		loss: 0.082	acc: 0.977
+INFO:utils:D		loss: 0.084	acc: 0.958
+INFO:utils:E		loss: 0.006	acc: 1.000
+INFO:utils:Total average:		loss: 0.104	acc: 0.960
+INFO:utils:Epoch-10	loss:0.00069
+INFO:utils:A		loss: 0.178	acc: 0.931
+INFO:utils:B		loss: 0.202	acc: 0.933
+INFO:utils:C		loss: 0.077	acc: 0.977
+INFO:utils:D		loss: 0.085	acc: 0.958
+INFO:utils:E		loss: 0.006	acc: 1.000
+INFO:utils:Total average:		loss: 0.110	acc: 0.960
+INFO:utils:Epoch-11	loss:0.00065
+INFO:utils:A		loss: 0.172	acc: 0.917
+INFO:utils:B		loss: 0.189	acc: 0.933
+INFO:utils:C		loss: 0.083	acc: 0.977
+INFO:utils:D		loss: 0.082	acc: 0.958
+INFO:utils:E		loss: 0.005	acc: 1.000
+INFO:utils:Total average:		loss: 0.106	acc: 0.957
+INFO:utils:A		loss: 0.167	acc: 0.917
+INFO:utils:B		loss: 0.097	acc: 0.950
+INFO:utils:C		loss: 0.156	acc: 0.953
+INFO:utils:D		loss: 0.069	acc: 0.958
+INFO:utils:E		loss: 0.008	acc: 1.000
+INFO:utils:Total average:		loss: 0.099	acc: 0.956
+INFO:utils:A		loss: 2.764	acc: 0.237
+INFO:utils:B		loss: 1.794	acc: 0.440
+INFO:utils:C		loss: 0.880	acc: 0.731
+INFO:utils:D		loss: 1.235	acc: 0.728
+INFO:utils:E		loss: 0.652	acc: 0.817
+INFO:utils:Total average:		loss: 1.465	acc: 0.591
+INFO:utils:Version: baseline(resnet18)-seed_48, Seed: 48
+INFO:utils:Num classes: 5
